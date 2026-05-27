@@ -1,6 +1,6 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ovn8-Delegates-Lambdas-Events", "Ovn8-Delegates-Lambdas-Events\Ovn8-Delegates-Lambdas-Events.csproj", "{34D3142E-8DE0-4FF4-881C-16B1122B369B}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DelegatesEventsLambda", "DelegatesEventsLambda\DelegatesEventsLambda.csproj", "{34D3142E-8DE0-4FF4-881C-16B1122B369B}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
